@@ -1,5 +1,8 @@
 {
   "active_printer_id": "default",
+  "appearance": {
+    "show_widget_labels": true
+  },
   "config_version": 36,
   "dark_mode": true,
   "display": {
@@ -44,6 +47,7 @@
       "valid": false
     }
   },
+  "language": "de",
   "log_path": "/tmp/helixscreen.log",
   "motion": {
     "jog_mode": 1
@@ -73,17 +77,21 @@
       "fans": {
         "chamber": "",
         "exhaust": "",
-        "hotend": "heater_fan hotend_fan",
-        "part": "fan"
+        "hotend": "",
+        "part": ""
+      },
+      "filament": {
+        "auto_cooldown": false
       },
       "hardware": {
         "expected": [],
         "last_snapshot": {},
         "optional": []
       },
+      "hardware_setup_deferred": true,
       "heaters": {
-        "bed": "heater_bed",
-        "hotend": "extruder"
+        "bed": "",
+        "hotend": ""
       },
       "leds": {
         "selected": [],
@@ -110,7 +118,7 @@
         "total_h": 0.0
       },
       "moonraker_api_key": false,
-      "moonraker_host": "127.0.0.1",
+      "moonraker_host": "192.168.178.42",
       "moonraker_port": 7125,
       "motion": {
         "bed_map_clearance": 5,
@@ -125,15 +133,19 @@
         "turbo_inner": 10.0,
         "turbo_outer": 50.0
       },
+      "printer_name": "Doom Trident",
       "temp_sensors": {
-        "bed": "heater_bed",
-        "hotend": "extruder"
-      }
+        "bed": "None",
+        "hotend": "None"
+      },
+      "type": "Voron Trident",
+      "wizard_completed": true
     },
     "show_printer_switcher": false
   },
-  "telemetry_enabled": false,
+  "telemetry_enabled": true,
   "theme": {
     "preset": 0
-  }
+  },
+  "wizard_completed": true
 }
