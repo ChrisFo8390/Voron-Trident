@@ -54,6 +54,9 @@
   },
   "printers": {
     "default": {
+      "bed_occupancy": {
+        "last_occupied": "{\"filename\":\"NexABS -Zusammengefuhrt-177.982g-4h48m.gcode\",\"job_id\":\"00015D\",\"object_height\":20.0,\"start_time\":1796389278.6963594}"
+      },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
         "load_filament": {
@@ -84,8 +87,48 @@
         "auto_cooldown": false
       },
       "hardware": {
-        "expected": [],
-        "last_snapshot": {},
+        "expected": [
+          "fan_generic BedFans",
+          "heater_fan hotend_fan",
+          "fan",
+          "output_pin caselight",
+          "output_pin BT_Light",
+          "neopixel logo_led",
+          "neopixel board_rgb"
+        ],
+        "last_snapshot": {
+          "fans": [
+            "fan_generic BedFans",
+            "heater_fan hotend_fan",
+            "fan"
+          ],
+          "filament_sensors": [],
+          "heaters": [
+            "heater_bed",
+            "extruder"
+          ],
+          "leds": [
+            "output_pin caselight",
+            "output_pin BT_Light",
+            "neopixel logo_led",
+            "neopixel board_rgb"
+          ],
+          "sensors": [
+            "temperature_sensor Chamber",
+            "temperature_sensor Bed_Plate",
+            "temperature_sensor Raspberry_pi",
+            "temperature_sensor Octopus_temp",
+            "temperature_sensor EBB_MCU",
+            "temperature_sensor cartographer",
+            "tmc2240 stepper_x",
+            "tmc2240 stepper_y",
+            "tmc2240 stepper_z",
+            "tmc2240 stepper_z1",
+            "tmc2240 stepper_z2",
+            "temperature_sensor cartographer_coil"
+          ],
+          "timestamp": "2026-12-29T16:53:35Z"
+        },
         "optional": []
       },
       "hardware_setup_deferred": true,
@@ -94,7 +137,34 @@
         "hotend": ""
       },
       "leds": {
+        "auto_paired_bases": [
+          "CASE_LIGHT"
+        ],
+        "color_presets": [
+          "#FF4444",
+          "#FF6B35",
+          "#66BB6A",
+          "#00BCD4",
+          "#2962FF",
+          "#9C27B0",
+          "#FF4081"
+        ],
+        "last_brightness": 100,
+        "last_color": "#FFFFFF",
+        "last_white": 0.0,
+        "led_on_at_start": false,
+        "macro_devices": [
+          {
+            "name": "Case Light",
+            "off_macro": "CASE_LIGHT_OFF",
+            "on_macro": "CASE_LIGHT_ON",
+            "presets": [],
+            "toggle_macro": "",
+            "type": "on_off"
+          }
+        ],
         "selected": [],
+        "startup_brightness": 80,
         "strip": ""
       },
       "maintenance": {
@@ -132,6 +202,123 @@
         "show_actual_position": false,
         "turbo_inner": 10.0,
         "turbo_outer": 50.0
+      },
+      "panel_widgets": {
+        "home": {
+          "default": {
+            "hash": "6782688a60dd6292",
+            "signature": "large|16|10|||ams_is_tool_changer=0,ams_slot_count=0,filament_sensor_count=0,home_dryer_available=1,led_controllable=1,printer_has_bed_mesh=1|table=1"
+          },
+          "grid": "16x10",
+          "main_page_index": 0,
+          "next_page_id": 1,
+          "pages": [
+            {
+              "id": "main",
+              "widgets": [
+                {
+                  "col": 0,
+                  "colspan": 4,
+                  "enabled": true,
+                  "id": "printer_image",
+                  "row": 0,
+                  "rowspan": 4
+                },
+                {
+                  "col": 4,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "temperature",
+                  "row": 0,
+                  "rowspan": 2
+                },
+                {
+                  "col": 12,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "fan_stack",
+                  "row": 0,
+                  "rowspan": 2
+                },
+                {
+                  "col": 14,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "notifications",
+                  "row": 0,
+                  "rowspan": 2
+                },
+                {
+                  "col": 0,
+                  "colspan": 8,
+                  "config": {
+                    "layout_style": "detailed"
+                  },
+                  "enabled": true,
+                  "id": "print_status",
+                  "row": 4,
+                  "rowspan": 4
+                },
+                {
+                  "col": 12,
+                  "colspan": 4,
+                  "enabled": true,
+                  "id": "temp_graph",
+                  "row": 6,
+                  "rowspan": 4
+                },
+                {
+                  "col": 0,
+                  "colspan": 8,
+                  "enabled": true,
+                  "id": "tips",
+                  "row": 8,
+                  "rowspan": 2
+                },
+                {
+                  "col": 8,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "led",
+                  "row": 0,
+                  "rowspan": 2
+                },
+                {
+                  "col": 10,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "dryer",
+                  "row": 0,
+                  "rowspan": 2
+                },
+                {
+                  "col": 8,
+                  "colspan": 4,
+                  "enabled": true,
+                  "id": "bed_mesh_tile",
+                  "row": 6,
+                  "rowspan": 4
+                },
+                {
+                  "col": -1,
+                  "colspan": 2,
+                  "enabled": false,
+                  "id": "filament",
+                  "row": -1,
+                  "rowspan": 2
+                },
+                {
+                  "col": 6,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "bed_temperature",
+                  "row": 0,
+                  "rowspan": 2
+                }
+              ]
+            }
+          ]
+        }
       },
       "printer_name": "Doom Trident",
       "temp_sensors": {
