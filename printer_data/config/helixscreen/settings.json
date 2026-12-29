@@ -11,6 +11,7 @@
     "dim_sec": 600,
     "drm_device": "",
     "gcode_render_mode": 0,
+    "glass_effects": true,
     "glass_probe": {
       "board": "egl/4c/100bm/1024x600/32bpp",
       "frame_ms": 5.963554,
@@ -20,6 +21,7 @@
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
     "sleep_sec": 3600,
+    "theme": "dracula",
     "time_format": 1,
     "timezone": "Europe/Berlin"
   },
@@ -56,6 +58,9 @@
   },
   "printers": {
     "default": {
+      "appearance": {
+        "toolhead_style": 2
+      },
       "bed_occupancy": {
         "last_occupied": "{\"filename\":\"NexABS -Zusammengefuhrt-177.982g-4h48m.gcode\",\"job_id\":\"00015D\",\"object_height\":20.0,\"start_time\":1796389278.6963594}"
       },
@@ -130,7 +135,7 @@
             "tmc2240 stepper_z2",
             "temperature_sensor cartographer_coil"
           ],
-          "timestamp": "2026-12-29T19:48:15Z"
+          "timestamp": "2026-12-29T22:17:42Z"
         },
         "optional": []
       },
