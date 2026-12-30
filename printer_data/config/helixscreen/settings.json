@@ -110,7 +110,8 @@
           "fans": [
             "fan_generic BedFans",
             "heater_fan hotend_fan",
-            "fan"
+            "fan",
+            "controller_fan stepper_fans"
           ],
           "filament_sensors": [],
           "heaters": [
@@ -136,7 +137,7 @@
             "tmc2240 stepper_z2",
             "temperature_sensor cartographer_coil"
           ],
-          "timestamp": "2026-12-30T18:58:44Z"
+          "timestamp": "2026-12-30T20:15:25Z"
         },
         "optional": []
       },
