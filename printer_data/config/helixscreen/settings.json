@@ -54,7 +54,8 @@
   "language": "de",
   "log_path": "/tmp/helixscreen.log",
   "motion": {
-    "jog_mode": 1
+    "jog_mode": 1,
+    "jog_step": 10.0
   },
   "printers": {
     "default": {
@@ -135,7 +136,7 @@
             "tmc2240 stepper_z2",
             "temperature_sensor cartographer_coil"
           ],
-          "timestamp": "2026-12-29T22:17:42Z"
+          "timestamp": "2026-12-29T22:36:52Z"
         },
         "optional": []
       },
@@ -210,9 +211,9 @@
         "coarse_outer": 10.0,
         "fine_inner": 0.10000000149011612,
         "fine_outer": 1.0,
-        "jog_speed_xy": 6000,
+        "jog_speed_xy": 12000,
         "jog_speed_z": 600,
-        "layout": 0,
+        "layout": 2,
         "show_actual_position": false,
         "turbo_inner": 10.0,
         "turbo_outer": 50.0
