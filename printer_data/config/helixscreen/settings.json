@@ -14,9 +14,9 @@
     "glass_effects": true,
     "glass_probe": {
       "board": "egl/4c/100bm/1024x600/32bpp",
-      "frame_ms": 5.963554,
-      "passed": true,
-      "version": "1.1.6 (0cae726)"
+      "frame_ms": 6.44099,
+      "passed": false,
+      "version": "1.1.7 (439c3c5)"
     },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
@@ -92,7 +92,8 @@
         "part": "fan"
       },
       "filament": {
-        "auto_cooldown": false
+        "auto_cooldown": false,
+        "legacy_tool_import_done": true
       },
       "hardware": {
         "expected": [
@@ -113,17 +114,30 @@
             "fan",
             "controller_fan stepper_fans"
           ],
-          "filament_sensors": [],
+          "filament_sensors": [
+            "filament_switch_sensor mmu_entry_0",
+            "filament_switch_sensor mmu_entry_1",
+            "filament_switch_sensor mmu_exit_0",
+            "filament_switch_sensor mmu_exit_1",
+            "filament_switch_sensor filament_compression",
+            "filament_switch_sensor filament_tension"
+          ],
           "heaters": [
             "heater_bed",
             "extruder"
           ],
           "leds": [
+            "neopixel _unit0_gate0_leds",
+            "neopixel _unit0_gate1_leds",
+            "neopixel _unit0_gate0_box",
+            "neopixel _unit0_gate1_box",
             "output_pin caselight",
             "neopixel logo_led",
             "neopixel board_rgb"
           ],
           "sensors": [
+            "temperature_sensor unit0_mcu0",
+            "temperature_sensor unit0_mcu1",
             "temperature_sensor Chamber",
             "temperature_sensor Bed_Plate",
             "temperature_sensor Raspberry_pi",
@@ -137,7 +151,7 @@
             "tmc2240 stepper_z2",
             "temperature_sensor cartographer_coil"
           ],
-          "timestamp": "2026-12-31T16:51:36Z"
+          "timestamp": "2027-01-01T20:31:25Z"
         },
         "optional": []
       },
@@ -257,31 +271,106 @@
                   "rowspan": 2
                 },
                 {
-                  "col": 14,
+                  "col": -1,
                   "colspan": 2,
-                  "enabled": true,
+                  "enabled": false,
                   "id": "notifications",
-                  "row": 0,
+                  "row": -1,
                   "rowspan": 2
                 },
                 {
-                  "col": 0,
+                  "col": -1,
                   "colspan": 8,
                   "config": {
                     "layout_style": "detailed"
                   },
-                  "enabled": true,
+                  "enabled": false,
                   "id": "print_status",
-                  "row": 4,
+                  "row": -1,
                   "rowspan": 4
                 },
                 {
-                  "col": 12,
-                  "colspan": 4,
+                  "col": 0,
+                  "colspan": 16,
+                  "config": {
+                    "follow_overlay": true,
+                    "sensors": [
+                      {
+                        "color": 16729156,
+                        "enabled": true,
+                        "name": "extruder"
+                      },
+                      {
+                        "color": 8962256,
+                        "enabled": true,
+                        "name": "heater_bed"
+                      },
+                      {
+                        "color": 10731148,
+                        "enabled": true,
+                        "name": "chamber"
+                      },
+                      {
+                        "color": 15453067,
+                        "enabled": false,
+                        "name": "tmc2240 stepper_x"
+                      },
+                      {
+                        "color": 11833005,
+                        "enabled": false,
+                        "name": "tmc2240 stepper_y"
+                      },
+                      {
+                        "color": 13666160,
+                        "enabled": false,
+                        "name": "tmc2240 stepper_z"
+                      },
+                      {
+                        "color": 6193580,
+                        "enabled": false,
+                        "name": "tmc2240 stepper_z1"
+                      },
+                      {
+                        "color": 12542314,
+                        "enabled": false,
+                        "name": "tmc2240 stepper_z2"
+                      },
+                      {
+                        "color": 15453067,
+                        "enabled": true,
+                        "name": "temperature_sensor Bed_Plate"
+                      },
+                      {
+                        "color": 8962256,
+                        "enabled": false,
+                        "name": "temperature_sensor cartographer_coil"
+                      },
+                      {
+                        "color": 10731148,
+                        "enabled": false,
+                        "name": "temperature_sensor cartographer"
+                      },
+                      {
+                        "color": 15453067,
+                        "enabled": false,
+                        "name": "temperature_sensor EBB_MCU"
+                      },
+                      {
+                        "color": 11833005,
+                        "enabled": false,
+                        "name": "temperature_sensor Octopus_temp"
+                      },
+                      {
+                        "color": 13666160,
+                        "enabled": false,
+                        "name": "temperature_sensor Raspberry_pi"
+                      }
+                    ]
+                  },
                   "enabled": true,
                   "id": "temp_graph",
-                  "row": 6,
-                  "rowspan": 4
+                  "row": 4,
+                  "rowspan": 6
                 },
                 {
                   "col": -1,
@@ -309,14 +398,6 @@
                   "id": "dryer",
                   "row": 0,
                   "rowspan": 2
-                },
-                {
-                  "col": 8,
-                  "colspan": 4,
-                  "enabled": true,
-                  "id": "bed_mesh_tile",
-                  "row": 6,
-                  "rowspan": 4
                 },
                 {
                   "col": -1,
