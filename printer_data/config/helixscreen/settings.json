@@ -20,6 +20,7 @@
     },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
+    "screensaver_type": "flipclock",
     "sleep_sec": 3600,
     "theme": "dracula",
     "time_format": 1,
@@ -55,7 +56,7 @@
   "log_path": "/tmp/helixscreen.log",
   "motion": {
     "jog_mode": 1,
-    "jog_step": 10.0
+    "jog_step": 50.0
   },
   "printers": {
     "default": {
@@ -151,7 +152,7 @@
             "tmc2240 stepper_z2",
             "temperature_sensor cartographer_coil"
           ],
-          "timestamp": "2027-01-02T13:05:33Z"
+          "timestamp": "2027-01-02T14:13:51Z"
         },
         "optional": []
       },
@@ -293,7 +294,7 @@
                   "col": 0,
                   "colspan": 16,
                   "config": {
-                    "follow_overlay": true,
+                    "follow_overlay": false,
                     "sensors": [
                       {
                         "color": 16729156,
